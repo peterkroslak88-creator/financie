@@ -8,6 +8,26 @@ Osobná appka pre iPhone, ktorá spracuje výpisy z Tatra banky a ukáže, kam i
 - Všetky knižnice sú priamo v projekte, nič sa nenačítava z internetu. Bezpečnostné pravidlo (CSP) v `docs/index.html` navyše zakazuje akékoľvek spojenie mimo adresy appky.
 - Do repozitára sa **nikdy** nenahrávajú skutočné výpisy, zálohy ani snímky obrazovky (stráži to `.gitignore`). Testovacie výpisy v `tests/data/` sú úplne vymyslené.
 
+## Inštalácia do iPhonu
+
+Adresa appky: **https://peterkroslak88-creator.github.io/financie/**
+
+1. Na iPhone otvor adresu appky v **Safari**.
+2. Ťukni na **Zdieľať** (štvorček so šípkou hore; v novšom iOS je v ponuke **•••**).
+3. Vyber **Pridať na plochu**, nechaj názov **Financie** a ťukni na **Pridať**.
+4. Appku odteraz otváraj len ikonou **Financie** na ploche. Dáta v Safari a v appke na ploche sú oddelené,
+   preto výpisy importuj až v appke na ploche.
+5. Výpis (PDF) si stiahni v Internet bankingu Tatra banky do appky Súbory a v appke ťukni na **Importovať výpis**.
+6. Hneď potom si urob zálohu: **Nastavenia → Zálohovať → Uložiť zálohu → Uložiť do Súborov** (najlepšie na iCloud Drive).
+
+Po prvom otvorení appka funguje aj bez internetu. Keď vyjde nová verzia, hore sa ukáže **Aktualizovať**.
+
+Dôležité:
+- Ikonu appky z plochy nemaž – iPhone by vymazal aj jej dáta. Ak sa to stane, appku pridaj na plochu znova
+  a dáta obnov zo zálohy (tlačidlo **Obnoviť zo zálohy** na úvodnej obrazovke).
+- Adresa appky sa nesmie zmeniť: nepremenúvaj repozitár `financie` ani účet na GitHube. Appka na inej adrese by bola prázdna.
+- Na tomto GitHub účte radšej nezverejňuj cez GitHub Pages ďalšie stránky – mali by s appkou spoločnú doménu.
+
 ## Čo kde je
 
 | Priečinok | Čo obsahuje |
@@ -89,3 +109,14 @@ Platbu, ktorej kategóriu zmeníš ručne, appka sama nikdy nezmení. Platby bez
 
 Ak máš na localhost:8417 vlastné dáta, vymyslené výpisy skúšaj radšej na adrese http://test.localhost:8417 – má samostatné
 úložisko, takže sa testovacie platby nepomiešajú s tvojimi.
+
+## Nová verzia appky
+
+Appka sa zverejňuje cez GitHub Pages z priečinka `docs/` vo vetve `main` repozitára
+[peterkroslak88-creator/financie](https://github.com/peterkroslak88-creator/financie).
+
+1. `npm run build` a `npm test` (všetky testy musia prejsť).
+2. Zmeny uložiť a nahrať na GitHub: `git add -A`, `git commit`, `git push`.
+3. GitHub Pages novú verziu zverejní zvyčajne do pár minút a appka v iPhone ukáže **Aktualizovať**.
+
+Autor zmien v gite je neutrálny („Finančný analytik“), aby sa na GitHube nezobrazovalo meno ani e-mail.
