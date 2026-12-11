@@ -1,0 +1,22 @@
+# Pomocné nástroje (stiahnu sa príkazom `npm install`)
+node_modules/
+
+# !!! NIKDY nenahrávať skutočné výpisy, zálohy ani snímky obrazovky !!!
+# Povolené sú len úplne vymyslené testovacie súbory tests/data/vymysleny-* (vytvára ich npm run fixtures).
+*.pdf
+*.csv
+*.xls
+*.xlsx
+*zaloha*.json
+*backup*.json
+/*.png
+/*.jpg
+/*.jpeg
+/*.heic
+!tests/data/vymysleny-*.pdf
+!tests/data/vymysleny-*.csv
+
+# Systémové a lokálne súbory
+.DS_Store
+Thumbs.db
+.claude/settings.local.json

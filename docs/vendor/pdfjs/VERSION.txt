@@ -1,0 +1,3 @@
+pdfjs-dist 6.5.438 (legacy build)
+Knižnica na čítanie PDF od Mozilly (licencia Apache 2.0, pozri LICENSE.txt).
+Nekopíruj sem nič ručne – súbory vytvára príkaz npm run vendor.
